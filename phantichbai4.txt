@@ -1,0 +1,145 @@
+1. Hàm calculate_average(student)
+Input
+student: dict
+
+Ví dụ:
+
+{
+    "student_id": "SV001",
+    "name": "Nguyễn Văn A",
+    "math": 8.5,
+    "physics": 7.0,
+    "chemistry": 9.0
+}
+Output
+float
+Pseudocode
+Lấy điểm Toán
+Lấy điểm Lý
+Lấy điểm Hóa
+Tính trung bình = (Toán + Lý + Hóa) / 3
+Trả về kết quả
+2. Hàm get_academic_rank(average_score)
+Input
+average_score: float
+Output
+str
+
+Ví dụ:
+
+"Giỏi"
+"Khá"
+"Trung bình"
+"Yếu"
+Pseudocode
+Nếu ĐTB >= 8:
+    trả về "Giỏi"
+
+Nếu ĐTB >= 6.5:
+    trả về "Khá"
+
+Nếu ĐTB >= 5:
+    trả về "Trung bình"
+
+Ngược lại:
+    trả về "Yếu"
+3. Hàm display_grades(records)
+Input
+records: list
+Output
+None
+Pseudocode
+Nếu danh sách rỗng:
+    thông báo chưa có dữ liệu
+    kết thúc hàm
+
+Duyệt từng sinh viên
+    gọi calculate_average()
+    gọi get_academic_rank()
+    in thông tin sinh viên
+4. Hàm find_student_by_id(records, student_id)
+Input
+records: list
+student_id: str
+Output
+dict hoặc None
+Pseudocode
+Duyệt danh sách sinh viên
+
+Nếu tìm thấy mã:
+    trả về dictionary sinh viên
+
+Không tìm thấy:
+    trả về None
+5. Hàm validate_score()
+Input
+
+Không có tham số (nhập trực tiếp từ bàn phím).
+
+Output
+float
+Pseudocode
+Lặp vô hạn
+
+Nhập điểm
+
+Thử ép kiểu float
+
+Nếu trong khoảng 0-10:
+    trả về điểm
+
+Nếu sai:
+    báo lỗi và nhập lại
+6. Hàm update_student_score(records)
+Input
+records: list
+Output
+None
+Pseudocode
+Nhập mã sinh viên
+Chuẩn hóa mã
+
+Tìm sinh viên
+
+Nếu không tồn tại:
+    báo lỗi
+    kết thúc
+
+Hiển thị menu môn học
+
+Nhập môn
+
+Nhập điểm mới bằng validate_score()
+
+Cập nhật điểm
+
+Thông báo thành công
+7. Hàm generate_report(records)
+Input
+records: list
+Output
+None
+Pseudocode
+Nếu danh sách rỗng:
+    báo chưa có dữ liệu
+
+Đếm tổng sinh viên
+
+Duyệt danh sách
+
+Tính ĐTB
+
+Nếu ĐTB >= 5:
+    tăng đếm đỗ
+
+Ngược lại:
+    tăng đếm trượt
+
+Tính phần trăm
+
+In báo cáo
+8. Hàm find_valedictorian(records)
+Input
+records: list
+Output
+None
